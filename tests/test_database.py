@@ -30,7 +30,7 @@ class TestDatabaseManager:
     def test_create_tables(self):
         """Тест создания таблиц"""
         # Проверяем, что таблицы созданы
-        cursor = self.db_manager.connection.cursor()
+        cursor = self.db_manager.conn.cursor()
 
         # Проверяем таблицу книг
         cursor.execute(
